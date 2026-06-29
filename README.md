@@ -6,11 +6,4 @@ let the data do the talking instead.
 ## 🛠️ Tech Used
 yfinance · pandas · numpy · ta · plotly · Jupyter Notebook
 
-## 📊 Progress
-- [x] Project setup
-- [x] Fetch NSE stock data
-- [x] RSI & MACD indicators
-- [x] Volume spike detection
-- [x] Trend score & screener
-      
 Made by Sarthak 👋
